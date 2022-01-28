@@ -5,7 +5,7 @@ To ease the process of developing beckn-enabled applications, Beckn in a box pro
 The participants will be able to configure the modules they require based on network role, domain, use cases, etc. and receive an output in the form of SDKs or a complete application which they can deploy.
 All modules and applications within beckn in a box are open source.
 
-BIAB BAP
+## BIAB BAP
 The Beckn-in-a-box BAP is a demand-side application developed as a Progressive Web Application (PWA). It allows organizations to onboard customers, discover goods and services around their location, place an order and undertake fulfilment and Post-fulfilment workflows.
 The BAP is a modular application consisting of 3 layers:
 UI layer - Built on Vuestorefront framework, the UI layer provides a clean and simple interface to the end-users of the application.
